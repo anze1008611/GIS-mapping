@@ -1,0 +1,226 @@
+{
+ "Misawa Air Base": {
+  "page": "Misawa Air Base",
+  "lat": 40.70527778,
+  "lon": 141.37194444,
+  "zh": "三澤飛行場",
+  "missing": false
+ },
+ "Yokota Air Base": {
+  "page": "Yokota Air Base",
+  "lat": 35.74861111,
+  "lon": 139.34861111,
+  "zh": "橫田飛行場",
+  "missing": false
+ },
+ "United States Fleet Activities Yokosuka": {
+  "page": "United States Fleet Activities Yokosuka",
+  "lat": 35.2932,
+  "lon": 139.671293,
+  "zh": "橫須賀海軍設施",
+  "missing": false
+ },
+ "Naval Air Facility Atsugi": {
+  "page": "Naval Air Facility Atsugi",
+  "lat": 35.45472222,
+  "lon": 139.45,
+  "zh": "厚木海軍飛行場",
+  "missing": false
+ },
+ "Camp Zama": {
+  "page": "Camp Zama",
+  "lat": 35.51383333,
+  "lon": 139.39366667,
+  "zh": "座間基地",
+  "missing": false
+ },
+ "Marine Corps Air Station Iwakuni": {
+  "page": "Marine Corps Air Station Iwakuni",
+  "lat": 34.145,
+  "lon": 132.24416667,
+  "zh": "岩國飛行場",
+  "missing": false
+ },
+ "United States Fleet Activities Sasebo": {
+  "page": "United States Fleet Activities Sasebo",
+  "lat": 33.16277778,
+  "lon": 129.71138889,
+  "zh": "佐世保海軍基地",
+  "missing": false
+ },
+ "Kadena Air Base": {
+  "page": "Kadena Air Base",
+  "lat": 26.35166667,
+  "lon": 127.76944444,
+  "zh": "嘉手纳空军基地",
+  "missing": false
+ },
+ "Marine Corps Air Station Futenma": {
+  "page": "Marine Corps Air Station Futenma",
+  "lat": 26.27083333,
+  "lon": 127.74805556,
+  "zh": "普天間飛行場",
+  "missing": false
+ },
+ "Camp Foster": {
+  "page": "Camp Foster",
+  "lat": 26.30138889,
+  "lon": 127.77972222,
+  "zh": null,
+  "missing": false
+ },
+ "Camp Schwab": {
+  "page": "Camp Schwab",
+  "lat": 26.524612,
+  "lon": 128.044324,
+  "zh": null,
+  "missing": false
+ },
+ "Kyogamisaki Communication Site": {
+  "page": "Kyogamisaki Communication Site",
+  "lat": null,
+  "lon": null,
+  "zh": null,
+  "missing": true
+ },
+ "Shariki Communication Site": {
+  "page": "Shariki Communication Site",
+  "lat": null,
+  "lon": null,
+  "zh": null,
+  "missing": true
+ },
+ "White Beach Naval Facility": {
+  "page": "White Beach Naval Facility",
+  "lat": null,
+  "lon": null,
+  "zh": null,
+  "missing": true
+ },
+ "Osan Air Base": {
+  "page": "Osan Air Base",
+  "lat": 37.09055556,
+  "lon": 127.02972222,
+  "zh": "烏山空軍基地",
+  "missing": false
+ },
+ "Kunsan Air Base": {
+  "page": "Kunsan Air Base",
+  "lat": 35.90361111,
+  "lon": 126.61583333,
+  "zh": null,
+  "missing": false
+ },
+ "Camp Humphreys": {
+  "page": "Camp Humphreys",
+  "lat": 36.96666667,
+  "lon": 127.03333333,
+  "zh": "漢弗萊營",
+  "missing": false
+ },
+ "Commander Fleet Activities Chinhae": {
+  "page": "Commander Fleet Activities Chinhae",
+  "lat": null,
+  "lon": null,
+  "zh": null,
+  "missing": false
+ },
+ "Camp Carroll (South Korea)": {
+  "page": "Camp Carroll (South Korea)",
+  "lat": null,
+  "lon": null,
+  "zh": null,
+  "missing": true
+ },
+ "Andersen Air Force Base": {
+  "page": "Andersen Air Force Base",
+  "lat": 13.57611111,
+  "lon": 144.92444444,
+  "zh": "安德森空军基地",
+  "missing": false
+ },
+ "Naval Base Guam": {
+  "page": "Naval Base Guam",
+  "lat": 13.44,
+  "lon": 144.6525,
+  "zh": null,
+  "missing": false
+ },
+ "Basa Air Base": {
+  "page": "Cesar Basa Air Base",
+  "lat": null,
+  "lon": null,
+  "zh": null,
+  "missing": false
+ },
+ "Fort Magsaysay": {
+  "page": "Fort Magsaysay",
+  "lat": 15.43388889,
+  "lon": 121.08722222,
+  "zh": null,
+  "missing": false
+ },
+ "Antonio Bautista Air Base": {
+  "page": "Antonio Bautista Air Base",
+  "lat": 9.74416667,
+  "lon": 118.75888889,
+  "zh": null,
+  "missing": false
+ },
+ "Mactan–Benito Ebuen Air Base": {
+  "page": "Mactan–Benito Ebuen Air Base",
+  "lat": 10.30722222,
+  "lon": 123.97888889,
+  "zh": null,
+  "missing": false
+ },
+ "Lumbia Airfield": {
+  "page": "Godofredo Juliano Air Base",
+  "lat": 8.41555556,
+  "lon": 124.61111111,
+  "zh": null,
+  "missing": false
+ },
+ "Naval Base Camilo Osias": {
+  "page": "Naval Base Camilo Osias",
+  "lat": 18.50416667,
+  "lon": 122.14861111,
+  "zh": null,
+  "missing": false
+ },
+ "Lal-lo International Airport": {
+  "page": "Lal-lo International Airport",
+  "lat": null,
+  "lon": null,
+  "zh": null,
+  "missing": true
+ },
+ "Camp Melchor Dela Cruz": {
+  "page": "Camp Melchor F. dela Cruz",
+  "lat": 17.0721,
+  "lon": 121.8651,
+  "zh": null,
+  "missing": false
+ },
+ "Balabac Island": {
+  "page": "Balabac Island",
+  "lat": 7.94194444,
+  "lon": 117.00805556,
+  "zh": "巴拉巴克岛",
+  "missing": false
+ },
+ "Changi Naval Base": {
+  "page": "Changi Naval Base",
+  "lat": 1.32111111,
+  "lon": 104.02583333,
+  "zh": "樟宜海軍基地",
+  "missing": false
+ },
+ "COMLOG WESTPAC": {
+  "page": "COMLOG WESTPAC",
+  "lat": null,
+  "lon": null,
+  "zh": null,
+  "missing": true
+ }
+}

@@ -6,6 +6,7 @@
 |---|---|---|---|
 | 广州市各区常住人口密度（2024 年） | 分级设色图 | A4 纵向 | [`maps/guangzhou_pop_density_2024`](maps/guangzhou_pop_density_2024) |
 | 东江流域研究区概况图 | 研究区概况图（高程分层设色 + 晕渲、水系、行政区、区位插图） | A4 横向 | [`maps/dongjiang_basin_study_area`](maps/dongjiang_basin_study_area) |
+| 美军在东亚及西太平洋地区的军事基地分布图 | 点分布专题图（含到我国领海基线的最短距离，附 shp） | A4 横向 | [`maps/us_military_bases_east_asia`](maps/us_military_bases_east_asia) |
 
 ## 预览
 
@@ -15,5 +16,8 @@
 ### 东江流域研究区概况图
 <img src="maps/dongjiang_basin_study_area/output/dongjiang_basin_study_area_A4_300dpi.png" width="720">
 
+### 美军在东亚及西太平洋地区的军事基地分布图
+<img src="maps/us_military_bases_east_asia/output/us_military_bases_east_asia_A4_300dpi.jpg" width="720">
+
 ## 注意
-各图使用的行政区划边界来自阿里云 DataV.GeoAtlas，**不是带审图号的标准地图**。正式发表前请核对审图要求，详见各图文件夹的 README。
+各图使用的行政区划边界来自阿里云 DataV.GeoAtlas 或 Natural Earth，**不是带审图号的标准地图**。正式发表前请核对审图要求，详见各图文件夹的 README。

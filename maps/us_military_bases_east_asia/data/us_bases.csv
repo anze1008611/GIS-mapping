@@ -1,0 +1,27 @@
+id,name_cn,name_en,country,service,category,role,lon,lat,coord_src
+1,三泽空军基地,Misawa Air Base,日本,空军,美军驻扎,美空军第35战斗机联队驻地，与日本航空自卫队共用,141.37194444,40.70527778,en.wikipedia: Misawa Air Base
+2,横田空军基地,Yokota Air Base,日本,空军,美军驻扎,驻日美军司令部、美第5航空队司令部,139.34861111,35.74861111,en.wikipedia: Yokota Air Base
+3,横须贺海军基地,United States Fleet Activities Yokosuka,日本,海军,美军驻扎,美海军第七舰队司令部、航母前沿部署母港,139.671293,35.2932,en.wikipedia: United States Fleet Activities Yokosuka
+4,厚木海军航空设施,Naval Air Facility Atsugi,日本,海军,美军驻扎,美海军航空设施，与日本海上自卫队共用,139.45,35.45472222,en.wikipedia: Naval Air Facility Atsugi
+5,座间营,Camp Zama,日本,陆军,美军驻扎,驻日美国陆军司令部,139.39366667,35.51383333,en.wikipedia: Camp Zama
+6,岩国海军陆战队航空站,Marine Corps Air Station Iwakuni,日本,海军陆战队,美军驻扎,美海军陆战队航空站，航母舰载机联队陆上基地,132.24416667,34.145,en.wikipedia: Marine Corps Air Station Iwakuni
+7,佐世保海军基地,United States Fleet Activities Sasebo,日本,海军,美军驻扎,美海军两栖舰船前沿部署母港,129.71138889,33.16277778,en.wikipedia: United States Fleet Activities Sasebo
+8,京丹后通信所,Kyogamisaki Communication Site,日本,陆军,美军驻扎,美陆军 AN/TPY-2 X 波段雷达站,135.19527778,35.76666667,wikidata: Q18338652
+9,嘉手纳空军基地,Kadena Air Base,日本,空军,美军驻扎,美空军第18联队驻地，美军在远东最大的空军基地,127.76944444,26.35166667,en.wikipedia: Kadena Air Base
+10,普天间海军陆战队航空站,Marine Corps Air Station Futenma,日本,海军陆战队,美军驻扎,美海军陆战队航空站,127.74805556,26.27083333,en.wikipedia: Marine Corps Air Station Futenma
+11,施瓦布营,Camp Schwab,日本,海军陆战队,美军驻扎,美海军陆战队营地,128.044324,26.524612,en.wikipedia: Camp Schwab
+12,乌山空军基地,Osan Air Base,韩国,空军,美军驻扎,美第7航空队司令部、第51战斗机联队驻地,127.02972222,37.09055556,en.wikipedia: Osan Air Base
+13,群山空军基地,Kunsan Air Base,韩国,空军,美军驻扎,美空军第8战斗机联队驻地,126.61583333,35.90361111,en.wikipedia: Kunsan Air Base
+14,汉弗莱斯营,Camp Humphreys,韩国,陆军,美军驻扎,驻韩美军司令部、美第8集团军司令部,127.03333333,36.96666667,en.wikipedia: Camp Humphreys
+15,安德森空军基地,Andersen Air Force Base,美国（关岛）,空军,美军驻扎,美空军第36联队驻地，战略轰炸机轮驻基地,144.92444444,13.57611111,en.wikipedia: Andersen Air Force Base
+16,关岛海军基地,Naval Base Guam,美国（关岛）,海军,美军驻扎,美海军基地，潜艇中队驻地,144.6525,13.44,en.wikipedia: Naval Base Guam
+17,巴萨空军基地,Cesar Basa Air Base,菲律宾,空军,所在国基地·美军轮驻使用,菲律宾空军基地，《加强防务合作协议》（EDCA）场所,120.48333333,14.98333333,wikidata: Q2343940
+18,麦格赛赛堡,Fort Magsaysay,菲律宾,陆军,所在国基地·美军轮驻使用,菲律宾陆军基地，EDCA 场所,121.08722222,15.43388889,en.wikipedia: Fort Magsaysay
+19,安东尼奥·包蒂斯塔空军基地,Antonio Bautista Air Base,菲律宾,空军,所在国基地·美军轮驻使用,菲律宾空军基地（巴拉望），EDCA 场所,118.75888889,9.74416667,en.wikipedia: Antonio Bautista Air Base
+20,麦克坦-贝尼托·埃本空军基地,Mactan–Benito Ebuen Air Base,菲律宾,空军,所在国基地·美军轮驻使用,菲律宾空军基地（宿务），EDCA 场所,123.97888889,10.30722222,en.wikipedia: Mactan–Benito Ebuen Air Base
+21,伦比亚空军基地,Lumbia Air Base (Godofredo Juliano Air Base),菲律宾,空军,所在国基地·美军轮驻使用,菲律宾空军基地（棉兰老），EDCA 场所,124.61111111,8.41555556,en.wikipedia: Godofredo Juliano Air Base
+22,卡米洛·奥西亚斯海军基地,Naval Base Camilo Osias,菲律宾,海军,所在国基地·美军轮驻使用,菲律宾海军基地（卡加延省），2023 年新增 EDCA 场所,122.14861111,18.50416667,en.wikipedia: Naval Base Camilo Osias
+23,拉洛机场,Lal-lo Airport,菲律宾,空军,所在国基地·美军轮驻使用,菲律宾卡加延省机场，2023 年新增 EDCA 场所,121.74583333,18.18194444,wikidata: Q7058187
+24,梅尔乔·德拉克鲁斯营,Camp Melchor F. dela Cruz,菲律宾,陆军,所在国基地·美军轮驻使用,菲律宾陆军营地（伊莎贝拉省），2023 年新增 EDCA 场所,121.8651,17.0721,en.wikipedia: Camp Melchor F. dela Cruz
+25,巴拉巴克岛,Balabac Island,菲律宾,海军,所在国基地·美军轮驻使用,巴拉望省巴拉巴克岛，2023 年新增 EDCA 场所,117.00805556,7.94194444,en.wikipedia: Balabac Island
+26,樟宜海军基地,Changi Naval Base,新加坡,海军,所在国基地·美军轮驻使用,新加坡海军基地，美海军舰艇轮驻、补给,104.02583333,1.32111111,en.wikipedia: Changi Naval Base
