@@ -1,7 +1,19 @@
 # GIS制图
 
-论文、报告级别的 GIS 专题图。每张图在 `maps/<主题>/` 下，有导出的图片（PNG / PDF / SVG）、QGIS 工程文件、源数据和出图脚本。
+论文、报告级别的 GIS 专题图。每张图在 `maps/<主题>/` 下，有导出的图片（PNG / PDF / SVG）、QGIS 工程文件、源数据、出图脚本和 README（数据来源与制图说明）。
 
-| 图 | 文件夹 |
-|---|---|
-| 广州市各区常住人口密度（2024 年） | [`maps/guangzhou_pop_density_2024`](maps/guangzhou_pop_density_2024) |
+| 图 | 类型 | 版式 | 文件夹 |
+|---|---|---|---|
+| 广州市各区常住人口密度（2024 年） | 分级设色图 | A4 纵向 | [`maps/guangzhou_pop_density_2024`](maps/guangzhou_pop_density_2024) |
+| 东江流域研究区概况图 | 研究区概况图（高程分层设色 + 晕渲、水系、行政区、区位插图） | A4 横向 | [`maps/dongjiang_basin_study_area`](maps/dongjiang_basin_study_area) |
+
+## 预览
+
+### 广州市各区常住人口密度（2024 年）
+<img src="maps/guangzhou_pop_density_2024/output/guangzhou_pop_density_2024_A4_300dpi.png" width="420">
+
+### 东江流域研究区概况图
+<img src="maps/dongjiang_basin_study_area/output/dongjiang_basin_study_area_A4_300dpi.png" width="720">
+
+## 注意
+各图使用的行政区划边界来自阿里云 DataV.GeoAtlas，**不是带审图号的标准地图**。正式发表前请核对审图要求，详见各图文件夹的 README。
