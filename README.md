@@ -9,6 +9,9 @@
 | 东江流域河网提取图（基于 GRASS GIS） | 水文分析图（DEM 提取河网、流域，Strahler 分级，附 shp） | A4 横向 | [`maps/dongjiang_stream_network`](maps/dongjiang_stream_network) |
 | 东江流域地形湿度指数（TWI）分布图 | 地形分析图（WhiteboxTools 计算 TWI，附 GeoTIFF） | A4 横向 | [`maps/dongjiang_twi`](maps/dongjiang_twi) |
 | 一水一色：东江支流水量图 | 水彩风格流域海报（支流各一色，色带宽度表示流量） | 竖版 3:4 | [`maps/dongjiang_one_river_one_color`](maps/dongjiang_one_river_one_color) |
+| 长江：发光河网 | 河网艺术图（支流分色，线宽表示流量） | 横版 8:5 | [`maps/yangtze_glowing_network`](maps/yangtze_glowing_network) |
+| 黄山：立体地形 | 三维地形渲染图 | 横版 4:3 | [`maps/huangshan_3d_relief`](maps/huangshan_3d_relief) |
+| 舟山群岛：仿古海图 | 仿古风格海图（晕滃线、水纹线） | 竖版 | [`maps/zhoushan_antique_chart`](maps/zhoushan_antique_chart) |
 | 美军在东亚及西太平洋地区的军事基地分布图 | 点分布专题图（含到我国领海基线的最短距离，附 shp） | A4 横向 | [`maps/us_military_bases_east_asia`](maps/us_military_bases_east_asia) |
 
 ## 预览
@@ -27,6 +30,15 @@
 
 ### 一水一色：东江支流水量图
 <img src="maps/dongjiang_one_river_one_color/output/dongjiang_one_river_one_color_300dpi.png" width="480">
+
+### 长江：发光河网
+<img src="maps/yangtze_glowing_network/output/yangtze_glowing_network_preview.jpg" width="720">
+
+### 黄山：立体地形
+<img src="maps/huangshan_3d_relief/output/huangshan_3d_relief_preview.jpg" width="720">
+
+### 舟山群岛：仿古海图
+<img src="maps/zhoushan_antique_chart/output/zhoushan_antique_chart_preview.jpg" width="480">
 
 ### 美军在东亚及西太平洋地区的军事基地分布图
 <img src="maps/us_military_bases_east_asia/output/us_military_bases_east_asia_A4_300dpi.jpg" width="720">
