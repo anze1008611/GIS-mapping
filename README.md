@@ -8,6 +8,7 @@
 | 东江流域研究区概况图 | 研究区概况图（高程分层设色 + 晕渲、水系、行政区、区位插图） | A4 横向 | [`maps/dongjiang_basin_study_area`](maps/dongjiang_basin_study_area) |
 | 东江流域河网提取图（基于 GRASS GIS） | 水文分析图（DEM 提取河网、流域，Strahler 分级，附 shp） | A4 横向 | [`maps/dongjiang_stream_network`](maps/dongjiang_stream_network) |
 | 东江流域地形湿度指数（TWI）分布图 | 地形分析图（WhiteboxTools 计算 TWI，附 GeoTIFF） | A4 横向 | [`maps/dongjiang_twi`](maps/dongjiang_twi) |
+| 一水一色：东江支流水量图 | 水彩风格流域海报（支流各一色，色带宽度表示流量） | 竖版 3:4 | [`maps/dongjiang_one_river_one_color`](maps/dongjiang_one_river_one_color) |
 | 美军在东亚及西太平洋地区的军事基地分布图 | 点分布专题图（含到我国领海基线的最短距离，附 shp） | A4 横向 | [`maps/us_military_bases_east_asia`](maps/us_military_bases_east_asia) |
 
 ## 预览
@@ -23,6 +24,9 @@
 
 ### 东江流域地形湿度指数（TWI）分布图
 <img src="maps/dongjiang_twi/output/dongjiang_twi_A4_300dpi.png" width="720">
+
+### 一水一色：东江支流水量图
+<img src="maps/dongjiang_one_river_one_color/output/dongjiang_one_river_one_color_300dpi.png" width="480">
 
 ### 美军在东亚及西太平洋地区的军事基地分布图
 <img src="maps/us_military_bases_east_asia/output/us_military_bases_east_asia_A4_300dpi.jpg" width="720">
