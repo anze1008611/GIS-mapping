@@ -9,6 +9,7 @@
 | 东江流域河网提取图（基于 GRASS GIS） | 水文分析图（DEM 提取河网、流域，Strahler 分级，附 shp） | A4 横向 | [`maps/dongjiang_stream_network`](maps/dongjiang_stream_network) |
 | 东江流域地形湿度指数（TWI）分布图 | 地形分析图（WhiteboxTools 计算 TWI，附 GeoTIFF） | A4 横向 | [`maps/dongjiang_twi`](maps/dongjiang_twi) |
 | 一水一色：东江支流水量图 | 水彩风格流域海报（支流各一色，色带宽度表示流量） | 竖版 3:4 | [`maps/dongjiang_one_river_one_color`](maps/dongjiang_one_river_one_color) |
+| 和平县旧时水运图 | 历史水运专题图（旧航道、内河港，地形晕渲底图） | A3 横向 | [`maps/heping_old_waterways`](maps/heping_old_waterways) |
 | 长江：发光河网 | 河网艺术图（支流分色，线宽表示流量） | 横版 8:5 | [`maps/yangtze_glowing_network`](maps/yangtze_glowing_network) |
 | 黄山：立体地形 | 三维地形渲染图 | 横版 4:3 | [`maps/huangshan_3d_relief`](maps/huangshan_3d_relief) |
 | 舟山群岛：仿古海图 | 仿古风格海图（晕滃线、水纹线） | 竖版 | [`maps/zhoushan_antique_chart`](maps/zhoushan_antique_chart) |
@@ -31,6 +32,9 @@
 ### 一水一色：东江支流水量图
 <img src="maps/dongjiang_one_river_one_color/output/dongjiang_one_river_one_color_300dpi.png" width="480">
 
+### 和平县旧时水运图
+<img src="maps/heping_old_waterways/output/heping_old_waterways_preview.jpg" width="720">
+
 ### 长江：发光河网
 <img src="maps/yangtze_glowing_network/output/yangtze_glowing_network_preview.jpg" width="720">
 
@@ -44,4 +48,4 @@
 <img src="maps/us_military_bases_east_asia/output/us_military_bases_east_asia_A4_300dpi.jpg" width="720">
 
 ## 注意
-各图使用的行政区划边界来自阿里云 DataV.GeoAtlas 或 Natural Earth，**不是带审图号的标准地图**。正式发表前请核对审图要求，详见各图文件夹的 README。
+各图使用的行政区划边界来自阿里云 DataV.GeoAtlas、高德地图或 Natural Earth，**不是带审图号的标准地图**。正式发表前请核对审图要求，详见各图文件夹的 README。
