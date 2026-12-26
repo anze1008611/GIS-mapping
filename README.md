@@ -10,6 +10,7 @@
 | 东江流域地形湿度指数（TWI）分布图 | 地形分析图（WhiteboxTools 计算 TWI，附 GeoTIFF） | A4 横向 | [`maps/dongjiang_twi`](maps/dongjiang_twi) |
 | 一水一色：东江支流水量图 | 水彩风格流域海报（支流各一色，色带宽度表示流量） | 竖版 3:4 | [`maps/dongjiang_one_river_one_color`](maps/dongjiang_one_river_one_color) |
 | 和平县旧时水运图 | 历史水运专题图（旧航道、内河港，地形晕渲底图） | A3 横向 | [`maps/heping_old_waterways`](maps/heping_old_waterways) |
+| 和平县旧时水运图（仿古版） | 仿古风格水运图（晕滃线、手工设色，30 m 地形与河道） | 横向 | [`maps/heping_antique_waterways`](maps/heping_antique_waterways) |
 | 长江：发光河网 | 河网艺术图（支流分色，线宽表示流量） | 横版 8:5 | [`maps/yangtze_glowing_network`](maps/yangtze_glowing_network) |
 | 黄山：立体地形 | 三维地形渲染图 | 横版 4:3 | [`maps/huangshan_3d_relief`](maps/huangshan_3d_relief) |
 | 舟山群岛：仿古海图 | 仿古风格海图（晕滃线、水纹线） | 竖版 | [`maps/zhoushan_antique_chart`](maps/zhoushan_antique_chart) |
@@ -34,6 +35,9 @@
 
 ### 和平县旧时水运图
 <img src="maps/heping_old_waterways/output/heping_old_waterways_preview.jpg" width="720">
+
+### 和平县旧时水运图（仿古版）
+<img src="maps/heping_antique_waterways/output/heping_antique_waterways_preview.jpg" width="720">
 
 ### 长江：发光河网
 <img src="maps/yangtze_glowing_network/output/yangtze_glowing_network_preview.jpg" width="720">
